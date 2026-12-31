@@ -1,6 +1,6 @@
 # Dead Media for Android
 
-[Download Dead Media 1.0.0-rc1 for Android](https://github.com/003ZEUS/dead-media-downloads/releases/download/v1.0.0-rc1/Dead-Media-1.0.0-rc1.apk) · [Release notes and checksum](https://github.com/003ZEUS/dead-media-downloads/releases/tag/v1.0.0-rc1) · [Dead Media website](https://deadmedia.fun/)
+[Download Dead Media 1.0.0-rc2 for Android](https://github.com/003ZEUS/dead-media-downloads/releases/download/v1.0.0-rc2/Dead-Media-1.0.0-rc2.apk) · [Release notes and checksum](https://github.com/003ZEUS/dead-media-downloads/releases/tag/v1.0.0-rc2) · [Dead Media website](https://deadmedia.fun/)
 
 This repository distributes the signed Android beta. You can keep using [Dead Media in your browser](https://deadmedia.fun/) on any device, including iPhone.
 
